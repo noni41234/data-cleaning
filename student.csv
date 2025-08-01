@@ -1,0 +1,11 @@
+stu_id,name,age,department,Fees,join_date,city
+101,Ritesh,18,CS,60000,2022-03-12,Kolkata
+102,Barsha,19,CS,85000,2023-07-09,Kolkata
+103,Shantanu,22,Management,55000,2023-01-11,Bankura
+104,Souvik,20,CS,92000,2018-11-11,Kolkata
+105,Koushik,22,CS,115000,2024-05-10,Malda
+106,Aritra,17,CS,62000,2022-03-15,Siliguri
+107,Mita,19,Finance,150000,2024-09-01,Bankura
+108,Gita,23,Management,75000,2022-05-12,Siliguri
+109,Sita,25,Finance,110000,2023-02-01,Malda
+102,Nita,35,Management,85000,2024-07-01,Malda
